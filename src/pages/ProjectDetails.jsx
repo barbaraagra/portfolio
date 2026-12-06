@@ -35,6 +35,7 @@ const ProjectDetails = () => {
     videos = [],
     videoPosters,
     videosTitle,
+    behindTheScenes,
     heroVideo,
     heroVideos = [],
   } = project;
@@ -114,6 +115,15 @@ const ProjectDetails = () => {
           videos={videos}
           posters={videoPosters}
           title={videosTitle}
+        />
+      )}
+
+      {behindTheScenes && (
+        <ProjectVideoGallery
+          videos={[behindTheScenes.video]}
+          posters={[behindTheScenes.poster]}
+          eyebrow="On Set"
+          title="Behind the Scenes"
         />
       )}
 

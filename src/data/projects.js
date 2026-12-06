@@ -37,6 +37,8 @@ import dramaposter1 from '../assets/videos/drama1-poster.jpg';
 import dramaposter2 from '../assets/videos/drama2-poster.jpg';
 import dramaposter3 from '../assets/videos/drama3-poster.jpg';
 import dramaposter4 from '../assets/videos/drama4-poster.jpg';
+import dramabastidores from '../assets/videos/drama-bastidores.mp4';
+import dramabastidoresposter from '../assets/videos/drama-bastidores-poster.jpg';
 
 
 import xquicdetail from '../assets/xquic-details.png';
@@ -88,6 +90,7 @@ export const projects = [
     videos: [drama1, drama2, drama3, drama4],
     videoPosters: [dramaposter1, dramaposter2, dramaposter3, dramaposter4],
     videosTitle: 'Social Media Videos',
+    behindTheScenes: { video: dramabastidores, poster: dramabastidoresposter },
   },
   {
     id: 1,

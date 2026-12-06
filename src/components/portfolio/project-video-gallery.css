@@ -87,3 +87,8 @@
     gap: 24px;
   }
 }
+
+/* 1 vídeo: centralizado */
+.project-video-gallery__grid--one {
+  grid-template-columns: minmax(0, 360px);
+}

@@ -1,7 +1,12 @@
 import React, { useEffect, useRef, useState } from 'react';
 import './project-video-gallery.css';
 
-const ProjectVideoGallery = ({ videos = [], posters = [], title = 'Instagram Reels' }) => {
+const ProjectVideoGallery = ({
+  videos = [],
+  posters = [],
+  title = 'Instagram Reels',
+  eyebrow = 'Video Showcase',
+}) => {
   const videoRefs = useRef([]);
   const [playingIndex, setPlayingIndex] = useState(null);
 
@@ -18,6 +23,11 @@ const ProjectVideoGallery = ({ videos = [], posters = [], title = 'Instagram Ree
     });
 
     const selectedVideo = videoRefs.current[index];
+
+    // pausa também os vídeos de outras galerias da mesma página
+    document.querySelectorAll('.project-video-gallery__video').forEach((video) => {
+      if (video !== selectedVideo) video.pause();
+    });
 
     if (!selectedVideo) return;
 
@@ -39,14 +49,14 @@ const ProjectVideoGallery = ({ videos = [], posters = [], title = 'Instagram Ree
     <section className="project-video-gallery">
       <div className="container">
         <div className="project-video-gallery__header">
-          <p className="project-video-gallery__eyebrow">Video Showcase</p>
+          <p className="project-video-gallery__eyebrow">{eyebrow}</p>
           <h2>{title}</h2>
         </div>
 
         <div
           className={`project-video-gallery__grid${
             videos.length === 4 ? ' project-video-gallery__grid--four' : ''
-          }`}
+          }${videos.length === 1 ? ' project-video-gallery__grid--one' : ''}`}
         >
           {videos.map((videoSrc, index) => (
             <div className="project-video-gallery__item" key={`${videoSrc}-${index}`}>
