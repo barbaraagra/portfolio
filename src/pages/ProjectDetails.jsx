@@ -33,6 +33,8 @@ const ProjectDetails = () => {
     year,
     longImage,
     videos = [],
+    videoPosters,
+    videosTitle,
     heroVideo,
     heroVideos = [],
   } = project;
@@ -108,7 +110,11 @@ const ProjectDetails = () => {
       )}
 
       {videos.length > 0 && (
-        <ProjectVideoGallery videos={videos} />
+        <ProjectVideoGallery
+          videos={videos}
+          posters={videoPosters}
+          title={videosTitle}
+        />
       )}
 
       {heroVideo && (

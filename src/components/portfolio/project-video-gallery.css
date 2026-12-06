@@ -79,3 +79,11 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* 4 vídeos: uma única linha no desktop */
+@media (min-width: 1101px) {
+  .project-video-gallery__grid--four {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+  }
+}

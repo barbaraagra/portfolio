@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import './project-video-gallery.css';
 
-const ProjectVideoGallery = ({ videos = [] }) => {
+const ProjectVideoGallery = ({ videos = [], posters = [], title = 'Instagram Reels' }) => {
   const videoRefs = useRef([]);
   const [playingIndex, setPlayingIndex] = useState(null);
 
@@ -40,10 +40,14 @@ const ProjectVideoGallery = ({ videos = [] }) => {
       <div className="container">
         <div className="project-video-gallery__header">
           <p className="project-video-gallery__eyebrow">Video Showcase</p>
-          <h2>Instagram Reels</h2>
+          <h2>{title}</h2>
         </div>
 
-        <div className="project-video-gallery__grid">
+        <div
+          className={`project-video-gallery__grid${
+            videos.length === 4 ? ' project-video-gallery__grid--four' : ''
+          }`}
+        >
           {videos.map((videoSrc, index) => (
             <div className="project-video-gallery__item" key={`${videoSrc}-${index}`}>
               <div className="project-video-gallery__video-wrapper">
@@ -54,6 +58,7 @@ const ProjectVideoGallery = ({ videos = [] }) => {
                   className="project-video-gallery__video"
                   controls={playingIndex === index}
                   preload="metadata"
+                  poster={posters[index]}
                   onPause={() => handlePause(index)}
                 >
                   <source src={videoSrc} type="video/mp4" />

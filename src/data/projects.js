@@ -15,6 +15,7 @@ import img14 from '../assets/card-zestly.png';
 import img15 from '../assets/card-tenis.png';
 import img16 from '../assets/card-bbd.png';
 import img17 from '../assets/card-social.png';
+import img18 from '../assets/card-drama.webp';
 
 import portwoohoo from '../assets/interiorprojeto/MockupWoohoo.jpg';
 import goodaydetail from '../assets/interiorprojeto/gooday-detail.png';
@@ -28,6 +29,14 @@ import dinoeragame from '../assets/videos/dinoeragame.mp4';
 import phdwebsite from '../assets/videos/phd-website.mp4';
 import tenisrio from '../assets/videos/tenis-rio-sp-open.mp4';
 import tenisjogar from '../assets/videos/tenis-vem-jogar.mp4';
+import drama1 from '../assets/videos/drama1.mp4';
+import drama2 from '../assets/videos/drama2.mp4';
+import drama3 from '../assets/videos/drama3.mp4';
+import drama4 from '../assets/videos/drama4.mp4';
+import dramaposter1 from '../assets/videos/drama1-poster.jpg';
+import dramaposter2 from '../assets/videos/drama2-poster.jpg';
+import dramaposter3 from '../assets/videos/drama3-poster.jpg';
+import dramaposter4 from '../assets/videos/drama4-poster.jpg';
 
 
 import xquicdetail from '../assets/xquic-details.png';
@@ -39,6 +48,47 @@ import bbddetail from '../assets/bbd-details.png';
 import socialdetail from '../assets/social-details.png';
 
 export const projects = [
+  {
+    id: 17,
+    slug: 'clube-drama',
+    categories: ['marketing', 'social media'],
+    image: img18,
+    title: 'Clube Drama',
+    subtitle: 'Pre-launch marketing for an online platform for actors: 20,000+ leads and a video with 1.1 million views.',
+    description: (
+      <>
+        Clube Drama was a Brazilian startup creating an online learning platform for actors. As
+        Marketing Director, I worked on building an audience before the product existed, through
+        scripts, video content with actors who are also influencers, social media, and email
+        marketing. I also researched competitors to guide the platform and collaborated on its
+        UX/UI.
+        <br />
+        <br />
+        One of the videos, featuring actress Valentina Herszage, went viral beyond the acting
+        community, with 1.1 million views and more than 58,000 likes on TikTok. The pre-launch
+        waitlist passed 20,000 sign-ups, although the startup never released the platform.
+        <br />
+        <a href="https://www.tiktok.com/@clubedrama/video/7371567777481559302" target="_blank" rel="noreferrer">
+          Watch the viral video
+        </a>
+        <br />
+        <a href="https://www.instagram.com/clubedrama/" target="_blank" rel="noreferrer">
+          Instagram
+        </a>
+        <br />
+        <a href="https://www.tiktok.com/@clubedrama" target="_blank" rel="noreferrer">
+          TikTok
+        </a>
+      </>
+    ),
+    client: 'Clube Drama',
+    role: 'Marketing Director',
+    tools: 'Premiere, CapCut, Lightroom, Meta Business Suite',
+    year: '2024',
+    videos: [drama1, drama2, drama3, drama4],
+    videoPosters: [dramaposter1, dramaposter2, dramaposter3, dramaposter4],
+    videosTitle: 'Social Media Videos',
+  },
   {
     id: 1,
     slug: 'gooday',
