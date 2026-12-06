@@ -64,7 +64,7 @@ export const projects = [
         UX/UI.
         <br />
         <br />
-        One of the videos, featuring Valentina Herszage, actress in the Oscar-nominated
+        One of the videos, featuring Valentina Herszage, actress in the Oscar-winning
         film <em>I’m Still Here</em>, went viral beyond the acting community, with 1.1 million views and more than 58,000 likes on TikTok. The pre-launch
         waitlist passed 20,000 sign-ups, although the startup never released the platform.
         <br />
