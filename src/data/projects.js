@@ -17,6 +17,7 @@ import img16 from '../assets/card-bbd.png';
 import img17 from '../assets/card-social.png';
 import img18 from '../assets/card-drama.webp';
 import img19 from '../assets/card-papori.jpg';
+import img20 from '../assets/card-bioraptor.jpg';
 
 import portwoohoo from '../assets/interiorprojeto/MockupWoohoo.jpg';
 import goodaydetail from '../assets/interiorprojeto/gooday-detail.png';
@@ -38,6 +39,7 @@ import dramaposter1 from '../assets/videos/drama1-poster.jpg';
 import dramaposter2 from '../assets/videos/drama2-poster.jpg';
 import dramaposter3 from '../assets/videos/drama3-poster.jpg';
 import dramaposter4 from '../assets/videos/drama4-poster.jpg';
+import bioraptor from '../assets/videos/bioraptor.mp4';
 import dramabastidores from '../assets/videos/drama-bastidores.mp4';
 import dramabastidoresposter from '../assets/videos/drama-bastidores-poster.jpg';
 
@@ -121,6 +123,36 @@ export const projects = [
     role: 'Marketing Manager',
     year: '2021 - 2022',
     cases: paporiCases,
+  },
+  {
+    id: 19,
+    slug: 'bioraptor',
+    categories: ['motion design'],
+    image: img20,
+    title: 'BioRaptor',
+    subtitle: 'Motion design for a science software company.',
+    description: (
+      <>
+        BioRaptor is a software company that helps bioprocessing scientists bring their data
+        together and analyze it in one platform. I created an 11-second motion piece that turns
+        this complex product into a simple story.
+        <br />
+        <br />
+        It opens with the problem: data scattered across spreadsheets and notebooks, shown through
+        kinetic typography and floating files. Everything then comes together in the logo and
+        leads into the product, with animated interface screens, charts, and an AI assistant,
+        before closing on the message “All in one place.”
+        <br />
+        <a href="https://bioraptor.ai" target="_blank" rel="noreferrer">
+          BioRaptor’s website
+        </a>
+      </>
+    ),
+    client: 'BioRaptor - Science Software',
+    role: 'Motion Designer',
+    tools: 'After Effects',
+    year: '2026',
+    heroVideo: bioraptor,
   },
   {
     id: 1,
