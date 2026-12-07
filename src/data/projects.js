@@ -16,6 +16,7 @@ import img15 from '../assets/card-tenis.png';
 import img16 from '../assets/card-bbd.png';
 import img17 from '../assets/card-social.png';
 import img18 from '../assets/card-drama.webp';
+import img19 from '../assets/card-papori.jpg';
 
 import portwoohoo from '../assets/interiorprojeto/MockupWoohoo.jpg';
 import goodaydetail from '../assets/interiorprojeto/gooday-detail.png';
@@ -48,6 +49,7 @@ import toriidetail from '../assets/torii-details.png';
 import zestlydetail from '../assets/zestly-details.png';
 import bbddetail from '../assets/bbd-details.png';
 import socialdetail from '../assets/social-details.png';
+import { paporiCases } from './paporiCases';
 
 export const projects = [
   {
@@ -91,6 +93,34 @@ export const projects = [
     videoPosters: [dramaposter1, dramaposter2, dramaposter3, dramaposter4],
     videosTitle: 'Social Media Videos',
     behindTheScenes: { video: dramabastidores, poster: dramabastidoresposter },
+  },
+  {
+    id: 18,
+    slug: 'papori-agency',
+    categories: ['marketing', 'social media', 'branding'],
+    image: img19,
+    title: 'Papori Agency',
+    subtitle: 'Marketing management for fashion, skincare, real estate, health, and jewelry brands at an agency in Lisbon.',
+    description: (
+      <>
+        Papori is a communication agency located in Lisbon, Portugal. As Marketing Manager, I
+        coordinated a team of 3 designers and created content for the digital channels of 6 client
+        accounts at the same time.
+        <br />
+        <br />
+        I worked directly with clients, from strategic alignment to results analysis, developed
+        brand guidelines, and contributed to new client acquisition. The projects below were
+        created by the agency’s team.
+        <br />
+        <a href="https://papori.pt/" target="_blank" rel="noreferrer">
+          Papori’s website
+        </a>
+      </>
+    ),
+    client: 'Papori Agency - Lisbon, Portugal',
+    role: 'Marketing Manager',
+    year: '2021 - 2022',
+    cases: paporiCases,
   },
   {
     id: 1,

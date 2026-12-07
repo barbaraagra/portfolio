@@ -3,6 +3,7 @@ import { useParams, Link } from 'react-router-dom';
 import { projects } from '../data/projects';
 import './project-details.css';
 import ProjectVideoGallery from '../components/portfolio/ProjectVideoGallery';
+import ProjectCases from '../components/portfolio/ProjectCases';
 
 const ProjectDetails = () => {
   const { slug } = useParams();
@@ -36,6 +37,7 @@ const ProjectDetails = () => {
     videoPosters,
     videosTitle,
     behindTheScenes,
+    cases = [],
     heroVideo,
     heroVideos = [],
   } = project;
@@ -109,6 +111,8 @@ const ProjectDetails = () => {
           <img src={longImage} alt={title} />
         </div>
       )}
+
+      {cases.length > 0 && <ProjectCases cases={cases} />}
 
       {videos.length > 0 && (
         <ProjectVideoGallery
